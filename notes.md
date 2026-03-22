@@ -1,0 +1,1 @@
+# Learning Notes Today I learned that Git is like a time machine for my code.
